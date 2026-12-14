@@ -5180,7 +5180,7 @@ dependencies = [
 [[package]]
 name = "serde_scene"
 version = "0.4.0"
-source = "git+https://v6.gh-proxy.org/https://github.com/ValueMovedHere/serde_scene.git?rev=90d232f25f3a06f8536ac19e44f046dd4cc1e2ea#90d232f25f3a06f8536ac19e44f046dd4cc1e2ea"
+source = "git+https://github.com/ValueMovedHere/serde_scene.git?rev=90d232f25f3a06f8536ac19e44f046dd4cc1e2ea#90d232f25f3a06f8536ac19e44f046dd4cc1e2ea"
 dependencies = [
  "anyhow",
  "avian3d",
